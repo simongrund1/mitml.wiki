@@ -1,5 +1,4 @@
-# mitml
-#### Tools for multiple imputation in multilevel modeling
+### mitml: Tools for multiple imputation in multilevel modeling
 
 This [R](https://www.r-project.org/) package provides tools for multiple imputation of missing data in multilevel modeling.
 It includes a user-friendly interface to the packages `pan` and `jomo`, and several functions for visualization, data management, and the analysis of multiply imputed data sets.
