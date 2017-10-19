@@ -15,6 +15,8 @@ The official [documentation](https://cran.r-project.org/web/packages/mitml/mitml
 
 Further examples and documentation are provided in HTML vignettes on [CRAN](https://cran.r-project.org/package=mitml) and on the follwing pages.
 
-* [Introduction](https://cdn.rawgit.com/simongrund1/mitml/214e2420/vignettes/Introduction.html)
+* [Introduction](https://cdn.rawgit.com/simongrund1/mitml/15c346b8/vignettes/Introduction.html)
+* [Imputation of missing data at Level 2](https://cdn.rawgit.com/simongrund1/mitml/15c346b8/vignettes/Level2.html)
+* [Analysis of multiply imputed data sets](https://cdn.rawgit.com/simongrund1/mitml/15c346b8/vignettes/Analysis.html)
 
 If you use `mitml` and have suggestions for improvement, please email me (see [here](https://cran.r-project.org/package=mitml)) or file an [issue](https://github.com/simongrund1/mitml/issues).
